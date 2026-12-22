@@ -1,0 +1,55 @@
+{
+  "manifest_version": 3,
+  "name": "LoadMan",
+  "version": "1.1",
+  "description": "ส่งการดาวน์โหลดจากเบราว์เซอร์ไปที่ LoadMan",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA2On5cDiISxiI0V2Ux0tYWMfvvMrnB78WABvbWzPMPgCk05YOufFi3n+h/EG3EufQrEmEHfklFuwIdoHkY6A1oYpMKtM8KgB+PB4glQohKHEgsbf4DECK+uIpwneCK2C+N9X+Ws1Vnon3Car49VqGV4LZNorybtb5RS4IxqA6lz6RFmQ4y/c2itN9gBYz4FeH5HTPHp/JNqHuiM9AH5Non1HqDf+ynM2heA/GKSHXi3I/CMyJKERtSkPSUXMq2jHu/t6uWD3FnD1ilBRURSz/bJ52Umg/ImzG0UxrcNFJe7XSPE0eGNCDL5ewmJUBVjmfqquV5qGXhT0lZtgp+wG2lQIDAQAB",
+  "permissions": [
+    "downloads",
+    "cookies",
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    },
+    "default_title": "โหลดวิดีโอนี้ด้วย LoadMan"
+  },
+  "icons": {
+    "48": "icons/icon48.png",
+    "32": "icons/icon32.png",
+    "128": "icons/icon128.png",
+    "16": "icons/icon16.png"
+  },
+  "content_scripts": [
+    {
+      "run_at": "document_start",
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "page.js"
+      ],
+      "all_frames": true
+    },
+    {
+      "css": [
+        "youtube.css"
+      ],
+      "matches": [
+        "*://*.youtube.com/*"
+      ],
+      "js": [
+        "youtube.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

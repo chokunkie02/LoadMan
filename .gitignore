@@ -1,0 +1,18 @@
+# สร้างใหม่ได้
+.venv/
+__pycache__/
+build/
+dist/
+
+# โน้ตส่วนตัวระหว่างทำงาน
+progress.md
+task_plan.md
+findings.md
+
+# ไฟล์ลองโลโก้ และไอคอนของแอปอื่นที่สคริปต์เดียวกันสร้าง
+assets/logo-choices.png
+assets/preview.png
+assets/luemplian-*
+assets/edge-profile/
+assets/*.html
+assets/*-1024.png

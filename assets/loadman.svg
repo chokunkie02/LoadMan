@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 120 120"><defs>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2.5" stdDeviation="2.5" flood-color="#000" flood-opacity=".28"/></filter>
+<filter id="sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#0b2a1f" flood-opacity=".35"/></filter>
+<linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="green2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5BF0B0"/><stop offset="1" stop-color="#0E9F67"/></linearGradient>
+<linearGradient id="boxf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC27A"/><stop offset="1" stop-color="#F0812E"/></linearGradient>
+<linearGradient id="boxb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9631E"/><stop offset="1" stop-color="#A44E14"/></linearGradient>
+<linearGradient id="boxl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFD39E"/><stop offset="1" stop-color="#F6A55C"/></linearGradient>
+<linearGradient id="yellow" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#FFD84D"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
+<linearGradient id="gray" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#C9CFD6"/><stop offset="1" stop-color="#7E8892"/></linearGradient>
+</defs><g filter="url(#sh2)" transform="translate(60,59) scale(1.05) translate(-60,-57.4)"><path d="M20,58l40,-12 40,12 -40,12z" fill="url(#boxb)"/><path transform="translate(60,40) scale(1.05)" d="M-11,-30h22a4,4 0 0 1 4,4v20h13a3,3 0 0 1 2.2,5l-26,28a5,5 0 0 1 -7.4,0l-26,-28a3,3 0 0 1 2.2,-5h13v-20a4,4 0 0 1 4,-4z" fill="url(#green2)" stroke="#fff" stroke-width="3.5" stroke-linejoin="round"/><path d="M20,58l40,12v38l-36,-11a6,6 0 0 1 -4,-6z" fill="url(#boxl)"/><path d="M100,58l-40,12v38l36,-11a6,6 0 0 0 4,-6z" fill="url(#boxf)"/><path d="M20,58l40,12 -10,13 -40,-12z" fill="#FFE0B8"/><path d="M100,58l-40,12 10,13 40,-12z" fill="#FFB86E"/></g></svg>
